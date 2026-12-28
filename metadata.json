@@ -1,0 +1,6 @@
+{
+  "name": "TANIVO AI",
+  "description": "Merak ettiğin şeyi fotoğrafla, hemen öğren. Çektiğin fotoğrafları analiz ederek nesnelerin adını, ne olduğunu, ne işe yaradığını ve nasıl çalıştığını açıklar.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
